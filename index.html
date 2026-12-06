@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><script src="lib/gate.js"></script><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Battle X — Web &amp; Digital Engineering</title><meta name="robots" content="noindex">
+<title>Battle X | Websites, E-commerce and Apps</title><meta name="robots" content="noindex">
 <link rel="icon" href="brand/bx-mark.png">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&family=Oswald:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -40,13 +40,11 @@ h2 .g{color:rgba(255,255,255,.38)}h2 em,h1 em{font-style:normal;color:var(--red2
 .ghost{position:absolute;left:50%;top:13%;translate:-50% 0;font:200 clamp(90px,19vw,310px)/1 var(--f);letter-spacing:-.06em;white-space:nowrap;color:transparent;background:linear-gradient(180deg,rgba(215,0,15,.55),rgba(215,0,15,.04) 88%);-webkit-background-clip:text;background-clip:text;z-index:-1;user-select:none}
 .s1 .copy{position:absolute;left:clamp(22px,5vw,80px);bottom:12%;max-width:330px;z-index:3}
 .s1 .copy p{font-size:14px;color:#cfc9c9;margin-bottom:22px}
-.s1 .stat{position:absolute;right:auto;left:40%;top:auto;bottom:9%;z-index:3;font:300 clamp(30px,3vw,46px)/1 var(--f);letter-spacing:-.02em}.stat small{font:300 12px var(--f);color:var(--mut);margin-left:8px;letter-spacing:0}
 .s1 .chip{position:absolute;right:23%;bottom:9%;z-index:3;display:flex;gap:10px;align-items:center;font-size:14px}
 .s1 .photo{position:absolute;right:clamp(20px,5vw,80px);bottom:8%;width:clamp(150px,17vw,250px);aspect-ratio:3/4;border-radius:6px;overflow:hidden;z-index:3;border:1px solid var(--line);box-shadow:0 30px 80px -20px rgba(215,0,15,.45)}
 .s1 .photo img{width:100%;height:100%;object-fit:cover}
 .s1 .photo:before{content:"";position:absolute;left:-1px;top:-1px;width:18px;height:18px;border-left:2px solid var(--red);border-top:2px solid var(--red);z-index:2}
-.s1 .tag{position:absolute;left:clamp(22px,5vw,80px);top:20%;z-index:3}
-@media(max-width:900px){.s1 .stat,.s1 .chip,.s1 .photo{display:none}.s1 .copy{right:22px;bottom:9%}}
+@media(max-width:900px){.s1 .chip,.s1 .photo{display:none}.s1 .copy{right:22px;bottom:9%}}
 /* S2 commerce */
 .s2{align-items:end}
 .s2:after{background:linear-gradient(180deg,#030304 0,rgba(3,3,4,.15) 28%,rgba(3,3,4,.1) 65%,#030304)}
@@ -101,7 +99,7 @@ h2 .g{color:rgba(255,255,255,.38)}h2 em,h1 em{font-style:normal;color:var(--red2
 .met div{padding:18px 24px;border-radius:20px;min-width:150px}.met b{display:block;font:200 44px/1 var(--f);letter-spacing:-.03em}.met b sup{font-size:.4em;color:var(--red2)}.met span{font-size:12px;color:var(--mut)}
 .note{margin-top:14px;font:400 10.5px var(--m);letter-spacing:.08em;color:#6c6666;text-transform:uppercase;max-width:560px}
 /* S6 process */
-.s6{padding:120px 0;background:radial-gradient(60% 40% at 50% 0,rgba(215,0,15,.18),transparent 70%),#030304}
+.s6{padding:120px 0;background:radial-gradient(ellipse at 42% 48%,rgba(215,0,15,.13),transparent 65%),var(--bg)}
 .s6 .wrap{width:min(1180px,calc(100% - 44px));margin-inline:auto}
 .s6 h2{font-size:clamp(34px,5vw,78px);margin-bottom:50px}
 .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
@@ -123,12 +121,10 @@ footer .wrap{width:min(1180px,calc(100% - 44px));margin-inline:auto;display:flex
 #gl{position:absolute;inset:0;width:100%;height:100%;z-index:0}
 .s1{align-items:center}
 .s1 .copy{position:absolute;left:clamp(22px,5vw,80px);bottom:12%;max-width:330px;z-index:3}.s1 .copy p{font-size:14px;color:#cfc9c9;margin-bottom:22px}
-.s1 .stat{position:absolute;right:auto;left:40%;top:auto;bottom:9%;z-index:3;font:300 clamp(30px,3vw,46px)/1 var(--f);letter-spacing:-.02em}.stat small{font:300 12px var(--f);color:var(--mut);margin-left:8px;letter-spacing:0}
 .s1 .chip{position:absolute;right:23%;bottom:9%;z-index:3;display:flex;gap:10px;align-items:center;font-size:14px}
 .s1 .photo{position:absolute;right:clamp(20px,5vw,80px);bottom:8%;width:clamp(150px,17vw,250px);aspect-ratio:3/4;border-radius:6px;overflow:hidden;z-index:3;border:1px solid var(--line);box-shadow:0 30px 80px -20px rgba(215,0,15,.45)}
 .s1 .photo img{width:100%;height:100%;object-fit:cover}
 .s1 .photo:before{content:"";position:absolute;left:-1px;top:-1px;width:18px;height:18px;border-left:2px solid var(--red);border-top:2px solid var(--red);z-index:2}
-.s1 .tag{position:absolute;left:clamp(22px,5vw,80px);top:20%;z-index:3}
 .bgimg{display:block;position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center}
 .s1 .bgimg{background:none}
 .s1:after{background:radial-gradient(60% 55% at 50% 52%,transparent,rgba(3,3,4,.65)),linear-gradient(0deg,#030304,transparent 20%)!important}
@@ -142,8 +138,7 @@ footer .wrap{width:min(1180px,calc(100% - 44px));margin-inline:auto;display:flex
 .s5:after{background:linear-gradient(90deg,#030304 18%,rgba(3,3,4,.25) 70%,rgba(3,3,4,.7)),linear-gradient(180deg,#030304,transparent 15%,transparent 85%,#030304)!important}
 .cta .bgimg{background-image:url(img/cta.webp)}
 .cta:after{background:linear-gradient(180deg,#030304,rgba(3,3,4,.1) 45%,rgba(3,3,4,.6))!important}
-.s6{background:#f4f2ef!important;color:#0D131A}.s6 h2{color:#0D131A}.s6 h2 .g{color:rgba(13,19,26,.45)!important}.s6 .mono{color:#6b6f75}.s6 .st{background:#fff;border:1px solid rgba(13,19,26,.12);backdrop-filter:none;box-shadow:0 20px 50px -30px rgba(13,19,26,.35)}.s6 .st h4{color:#0D131A}.s6 .st p{color:#4a4f56}.s6 .st em{color:#8a8e94}.s6 .st:hover{border-color:#D7000F}
-@media(max-width:900px){.s1 .stat,.s1 .chip,.s1 .photo{display:none}.s1 .copy{right:22px;bottom:9%}}
+@media(max-width:900px){.s1 .chip,.s1 .photo{display:none}.s1 .copy{right:22px;bottom:9%}}
 #stage{position:absolute;left:0;top:0;bottom:0;width:55%;z-index:2;background:radial-gradient(60% 60% at 50% 55%,rgba(215,0,15,.2),transparent 70%)}
 #stage:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 65%,rgba(6,6,8,.9));pointer-events:none}
 .view .pane{z-index:1}
@@ -153,72 +148,70 @@ footer .wrap{width:min(1180px,calc(100% - 44px));margin-inline:auto;display:flex
 </head><body>
 <nav><div class="in glass"><a class="logo" href="#"><img src="brand/bx-mark.png" alt="">BATTLE X</a>
 <div class="ls"><a href="about.html">About</a><a href="#services">Services</a><a href="#platform">Platform</a><a href="#process">Delivery</a><a href="#contact">Contact</a></div>
-<a class="pill glass" href="#contact">Book a call <b>↗</b></a></div></nav>
+<a class="pill glass" href="#contact">Connect with us <b>↗</b></a></div></nav>
 
-<header class="scene s1" data-p="0" data-b="1"><div class="bgimg"></div><div class="ghost">ENGINEER</div><canvas id="gl"></canvas>
+<header class="scene s1" data-p="0" data-b="1"><div class="bgimg"></div><div class="ghost">ENGINEER</div><canvas id="gl" role="img" aria-label="Four floating service tiers, from top to bottom: Web and Commerce, Apps and Integrations, AI and Loyalty, and Cloud and Support."></canvas>
   <div class="x"><div class="hl" style="top:26%"></div><div class="vl" style="left:14%"></div><div class="vl" style="right:30%"></div><div class="hl" style="bottom:24%"></div></div>
-  <div class="tag mono"><span style="color:var(--red)">●</span> &nbsp;Battle X · Web &amp; digital engineering</div>
-  <div class="copy"><h1 style="font:300 clamp(34px,3.4vw,52px)/1.04 var(--f);letter-spacing:-.035em;margin-bottom:18px">Engineered to convert. <em>Built to scale.</em></h1><p>Enterprise-grade websites, commerce, apps and AI — architected for speed, security and measurable revenue.</p><a class="pill glass" href="#services">Start <b>→</b></a></div>
-  <div class="stat">+99.9% <small>uptime target</small></div>
+  <div class="copy"><h1 style="font:300 clamp(34px,3.4vw,52px)/1.04 var(--f);letter-spacing:-.035em;margin-bottom:18px">We build websites, <em>stores and apps.</em></h1><p>We connect them to the tools your team already uses and help keep them running after launch.</p><a class="pill glass" href="#contact">Connect with us <b>→</b></a></div>
 </header>
 
 <section class="scene s2" id="platform"><div class="bgimg"></div>
   <div class="x"><div class="vl" style="left:50%"></div><div class="hl" style="top:44%"></div><span class="dot" style="left:calc(50% - 4px);top:calc(44% - 4px)"></span></div>
-  <div class="t rv"><h2>Commerce engineered for <span class="g">seamless</span> and <span class="g">secure</span> transactions.</h2><p>Headless storefronts, checkout and integrations built for conversion at scale.</p></div>
-  <div class="card glass rv"><img src="img/web.webp" alt=""><div><b>Smart storefront</b><span>Catalogue · checkout · payments</span></div></div>
-  <a class="go pill glass" href="#services">Explore now <b>→</b></a>
+  <div class="t rv"><h2>Make it easier <span class="g">to shop online.</span></h2><p>Give customers a straightforward way to find products and pay. We connect your store to the systems you use to manage stock and orders.</p></div>
+  <div class="card glass rv"><img src="img/web.webp" alt=""><div><b>Online storefront</b><span>Catalogue, checkout and payments</span></div></div>
+  <a class="go pill glass" href="#services">See our services <b>→</b></a>
 </section>
 
 <section class="scene s3" id="s3"><div class="bgimg"></div>
   <div class="x"><span class="dot r" style="left:34%;top:30%"></span></div>
-  <div class="t rv"><h2>Smart engineering <span class="g">for modern</span> enterprises.</h2><p>Measured on speed, security and revenue — not adjectives. Every build is scoped against performance budgets before a line of code is written.</p></div>
+  <div class="t rv"><h2>We set speed targets <span class="g">before we build.</span></h2><p>We agree on how fast key pages should load before development starts, then test them before launch.</p></div>
   <div class="perf glass rv"><div class="row"><i></i>Performance</div>
     <svg viewBox="0 0 260 84"><path class="ln" d="M0 70 C30 70 40 20 70 24 S110 66 140 50 S190 6 220 22 S250 30 260 12"/></svg>
     <big>95+</big><small>Lighthouse target</small></div>
-  <a class="go pill glass" href="#process">View platform <b>→</b></a>
+  <a class="go pill glass" href="#process">See how we work <b>→</b></a>
 </section>
 
 <section class="scene s4" id="services"><div class="bgimg"></div>
   <div class="x"><div class="hl" style="top:30%"></div><div class="vl" style="left:12%"></div><div class="vl" style="right:12%"></div><span class="dot" style="left:calc(12% - 4px);top:calc(30% - 4px)"></span><span class="dot" style="right:calc(12% - 4px);top:calc(30% - 4px)"></span></div>
-  <div class="stmt rv"><div class="mono" style="margin-bottom:20px"><span style="color:var(--red)">●</span> &nbsp;Capabilities</div>
-  <h2>Secure <span class="g">digital systems</span> made simple for modern business.</h2><p>Five disciplines, one engineering team — pick one to look closer.</p></div>
+  <div class="stmt rv"><div class="mono" style="margin-bottom:20px"><span style="color:var(--red)">●</span> &nbsp;Services</div>
+  <h2>What we <span class="g">can help with.</span></h2><p>Bring us a new project or a system you already use and want to improve.</p></div>
   <div class="svc rv"><div class="tabs" id="tabs"></div><div class="view glass" id="view"><div id="stage"></div></div></div>
 </section>
 
 <section class="scene s5"><div class="bgimg"></div>
-  <div class="wrap"><div class="mono rv" style="margin-bottom:18px"><span style="color:var(--red)">●</span> &nbsp;Architecture</div><h2 class="rv">Four layers. <em>One stack.</em></h2>
+  <div class="wrap"><div class="mono rv" style="margin-bottom:18px"><span style="color:var(--red)">●</span> &nbsp;Architecture</div><h2 class="rv">How the pieces <em>fit together.</em></h2>
   <div class="lay rv">
-    <div class="glass"><span class="n">L1</span><p><b>Experience</b><span>React / Next / Flutter · design system · WCAG AA</span></p></div>
-    <div class="glass"><span class="n">L2</span><p><b>API &amp; integration</b><span>REST · GraphQL · ERP / POS / payments · webhooks</span></p></div>
-    <div class="glass"><span class="n">L3</span><p><b>Data &amp; AI</b><span>Attribution · RAG agents · dashboards</span></p></div>
-    <div class="glass"><span class="n">L4</span><p><b>Cloud &amp; security</b><span>IaC · CI/CD · observability · backups &amp; DR</span></p></div>
+    <div class="glass"><span class="n">L1</span><p><b>Web &amp; app interfaces</b><span>React, Next.js, Flutter and accessible design</span></p></div>
+    <div class="glass"><span class="n">L2</span><p><b>APIs &amp; integrations</b><span>Connections to payments, point of sale and back office systems</span></p></div>
+    <div class="glass"><span class="n">L3</span><p><b>Data &amp; AI</b><span>Dashboards, attribution and AI that uses your own data</span></p></div>
+    <div class="glass"><span class="n">L4</span><p><b>Cloud &amp; security</b><span>Automated releases, monitoring, backups and recovery</span></p></div>
   </div>
   <div class="met rv"><div class="glass"><b>&lt;1<sup>s</sup></b><span>first paint target</span></div><div class="glass"><b>95<sup>+</sup></b><span>Lighthouse target</span></div><div class="glass"><b>99.9<sup>%</sup></b><span>uptime target</span></div><div class="glass"><b>AA</b><span>accessibility</span></div></div>
-  <p class="note rv">Engineering targets we scope against — not client results. Real case-study numbers to follow once cleared.</p></div>
+  <p class="note rv">These are project targets, not results from past work.</p></div>
 </section>
 
 <section class="s6" id="process"><div class="wrap">
-  <div class="mono rv" style="margin-bottom:18px"><span style="color:var(--red)">●</span> &nbsp;Delivery</div><h2 class="rv">From brief <span class="g" style="color:rgba(255,255,255,.38)">to production.</span></h2>
+  <div class="mono rv" style="margin-bottom:18px"><span style="color:var(--red)">●</span> &nbsp;Delivery</div><h2 class="rv">How we <span class="g">work with you.</span></h2>
   <div class="steps rv">
-    <div class="st glass"><span class="n">01</span><h4>Discover</h4><p>Systems audit, goals and a scoped technical plan.</p><em>Week 1–2</em></div>
-    <div class="st glass"><span class="n">02</span><h4>Architect</h4><p>Stack, data model, integrations and security design.</p><em>Week 2–4</em></div>
-    <div class="st glass"><span class="n">03</span><h4>Build</h4><p>Sprints with staging and CI/CD from the first commit.</p><em>Week 4–12</em></div>
-    <div class="st glass"><span class="n">04</span><h4>Launch</h4><p>Load, security and a11y testing; zero-downtime cut-over.</p><em>Go-live</em></div>
-    <div class="st glass"><span class="n">05</span><h4>Operate</h4><p>Monitoring, patching, optimisation — ongoing.</p><em>Ongoing</em></div>
+    <div class="st glass"><span class="n">01</span><h4>Understand</h4><p>We review what you have and agree on what needs to change.</p><em>Weeks 1 to 2</em></div>
+    <div class="st glass"><span class="n">02</span><h4>Plan</h4><p>We choose the tools and map out how your systems will connect.</p><em>Weeks 2 to 4</em></div>
+    <div class="st glass"><span class="n">03</span><h4>Build</h4><p>You can try the work on a test site as we build it.</p><em>Weeks 4 to 12</em></div>
+    <div class="st glass"><span class="n">04</span><h4>Launch</h4><p>We test for traffic, security and accessibility before going live.</p><em>Launch day</em></div>
+    <div class="st glass"><span class="n">05</span><h4>Support</h4><p>We monitor the system, apply updates and fix issues after launch.</p><em>Ongoing</em></div>
   </div></div></section>
 
 <section class="scene cta" id="contact"><div class="bgimg"></div>
-  <h2 class="rv">Let's engineer <em>your next system.</em></h2><p>Tell us what you're building. A senior engineer replies within one business day.</p>
-  <a class="pill solid" href="mailto:hello@battle-x.com">Book a technical call <b>↗</b></a></section>
+  <h2 class="rv">What are you <em>working on?</em></h2><p>Tell us a bit about your project. A senior engineer will reply within one business day.</p>
+  <a class="pill solid" href="mailto:hello@battle-x.com">Connect with us <b>↗</b></a></section>
 <footer><div class="wrap"><span>© 2026 Battle X · Battle Mind Creative · Kuala Lumpur · Draft concept</span><span>Privacy · Terms</span></div></footer>
 
 <script>
 const S=[
- {k:'web',t:'Website & E-commerce',d:'Headless and composable builds on a CMS your team controls. Checkout, catalogue and integrations engineered for conversion at scale.',l:['Headless CMS','Shopify / custom','Payments','SEO · AI-search']},
- {k:'app',t:'App Development',d:'Native-quality iOS, Android and web apps with clean APIs, offline resilience and release pipelines your business can trust.',l:['iOS · Android','Flutter / React','API design','App-store ops']},
- {k:'host',t:'Hosting & Maintenance',d:'Managed cloud infrastructure with monitoring, patching, backups and incident response — uptime is our problem, not yours.',l:['Managed cloud','24/7 monitoring','Backups · DR','Security patching']},
- {k:'ai',t:'AI Chatbot',d:'Production AI agents trained on your knowledge base and wired into your CRM, helpdesk and WhatsApp — with guardrails, handover and analytics.',l:['RAG on your data','WhatsApp · web','CRM sync','Guardrails']},
- {k:'loyalty',t:'Loyalty & Retention',d:'Loyalty engines, CRM journeys and data pipelines that turn one-time buyers into repeat revenue — measured down to the cohort.',l:['Loyalty programmes','CRM automation','Segmentation','Attribution']}];
+ {k:'web',t:'Website & E-commerce',d:'Get a site your team can update without calling a developer. For online stores, we set up your catalogue, checkout and payments.',l:['Headless CMS','Shopify or custom','Payments','Search visibility']},
+ {k:'app',t:'App Development',d:'We build apps for iOS, Android and the web, connect them to your systems and help you release updates.',l:['iOS and Android','Flutter and React','Offline support','App store releases']},
+ {k:'host',t:'Hosting & Maintenance',d:'We look after your hosting, install security updates and keep backups. If something breaks, we help get it back online.',l:['Managed cloud','24/7 monitoring','Backups and recovery','Security updates']},
+ {k:'ai',t:'AI Chatbot',d:'Give customers answers from your help docs on your website or WhatsApp. The bot can pass the conversation to your team when it gets stuck.',l:['Your help docs','WhatsApp and web','CRM integration','Human handover']},
+ {k:'loyalty',t:'Loyalty & Retention',d:'Give customers a reason to come back with rewards and follow-up messages. See which offers lead to a second purchase.',l:['Loyalty programmes','Automated messages','Customer groups','Campaign reporting']}];
 const tabs=document.getElementById('tabs'),view=document.getElementById('view');
 S.forEach((s,i)=>{const b=document.createElement('button');b.className='tab'+(i?'':' on');b.textContent=s.t;b.onclick=()=>pick(i);b.onmouseenter=()=>pick(i);tabs.appendChild(b);
  const p=document.createElement('div');p.className='pane'+(i?'':' on');p.innerHTML=`<div class="im"></div><div class="tx"><span class="mono">0${i+1} / 05</span><h3>${s.t}</h3><p>${s.d}</p><ul>${s.l.map(x=>'<li>'+x+'</li>').join('')}</ul></div>`;view.appendChild(p)});
